@@ -1,0 +1,17 @@
+{
+  "name": "andrew-mods",
+  "owner": {
+    "name": "andrew4dean-code",
+    "url": "https://github.com/andrew4dean-code"
+  },
+  "metadata": {
+    "description": "Local Claude Code mods."
+  },
+  "plugins": [
+    {
+      "name": "savvy-progress",
+      "source": "./savvy-progress",
+      "description": "Fork of johnnyvizz/claude-kit savvy-progress: the bar fills from inline task lists and the progress tool, and every subagent reports its own steps."
+    }
+  ]
+}

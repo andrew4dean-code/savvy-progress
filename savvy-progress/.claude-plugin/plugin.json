@@ -1,0 +1,38 @@
+{
+  "name": "savvy-progress",
+  "version": "1.2.1-andrew.27",
+  "description": "Progress bar above the prompt for any multi-step job (inline task lists, the progress tool, or subagents), plus an agents panel (/agents-info) where every subagent reports its own steps, with the context window and background commands. Fork of johnnyvizz/claude-kit savvy-progress.",
+  "author": {
+    "name": "johnnyvizz",
+    "url": "https://github.com/johnnyvizz"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Panel language",
+      "description": "auto follows Claude Code's language setting, then the system locale; en, ru or he (Hebrew, drawn right to left)",
+      "default": "auto",
+      "options": [
+        "auto",
+        "en",
+        "ru",
+        "he"
+      ]
+    },
+    "autoOpen": {
+      "type": "string",
+      "title": "Open the agents panel",
+      "description": "always (default): opens when each session starts; any: opens when any subagent starts; savvy: only for savvy-flow workers or a reported plan",
+      "default": "always",
+      "options": [
+        "always",
+        "any",
+        "savvy"
+      ]
+    }
+  },
+  "homepage": "https://github.com/johnnyvizz/claude-kit/tree/main/plugins/savvy-progress",
+  "repository": "https://github.com/johnnyvizz/claude-kit",
+  "license": "MIT"
+}
